@@ -115,6 +115,13 @@ a:hover { color: var(--honey-text); }
 .product p { color: var(--muted); font-size: 16px; }
 .product .soon { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600; color: var(--soft); }
 
+.product .buy { margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.price-sm { font-family: "Space Grotesk", sans-serif; font-size: 28px; font-weight: 700; }
+.btn-sm { font-size: 16px; padding: 12px 20px; }
+.guides { grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
+.bundles .bundle { border: 2px solid var(--honey); }
+.bundle .badge { align-self: flex-start; }
+
 /* Free band */
 .band { background: var(--honey); }
 .band .wrap { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; padding-top: 72px; padding-bottom: 72px; }
