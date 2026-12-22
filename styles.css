@@ -133,6 +133,12 @@ a:hover { color: var(--honey-text); }
 .tile { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
 .tile:hover { border-color: var(--honey); box-shadow: 0 6px 20px rgba(26, 26, 26, .08); }
 
+.group { font-family: "Space Grotesk", sans-serif; font-size: 22px; margin: 44px 0 18px; scroll-margin-top: 20px; }
+.guides.four { grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr)); }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; }
+.jump a { border: 1px solid #A8A399; border-radius: 99px; padding: 10px 18px; font-size: 15px; font-weight: 600; text-decoration: none; background: #fff; }
+.jump a:hover { border-color: var(--honey); }
+
 /* Guide details */
 .guide-dialog { width: min(820px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow: auto; border: 0; border-radius: 20px; padding: 40px; background: #fff; color: var(--ink); }
 .guide-dialog::backdrop { background: rgba(26, 26, 26, .65); }

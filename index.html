@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -100,7 +100,70 @@
 
     <div id="guides" class="more-products">
       <h3>Resume guides for one career</h3>
-      <p class="lead" style="margin-bottom: 24px">Only need help with one job? Each guide has 24 examples, 2 AI prompts and a list of jobs to search for. PDF, emailed to you within 24 hours.</p>
+      <p class="lead" style="margin-bottom: 20px">Only need help with one job? Each guide has 24 examples, 2 AI prompts and a list of jobs to search for. PDF, emailed to you within 24 hours. Tap any guide to see what's inside.</p>
+      <nav class="jump" aria-label="Guide types"><a href="#g-office">Office, money and customers</a><a href="#g-hands-on">Hands-on work</a><a href="#g-service">Schools, healthcare and government</a><a href="#g-fresh-start">Fresh starts and federal jobs</a></nav>
+      <div class="grid-2 bundles" style="margin-top: 24px">
+        <div class="product bundle">
+          <span class="badge">Save $2.99</span>
+          <h4>Pick any 2 guides</h4>
+          <p>Choose your two guides at checkout.</p>
+          <div class="buy"><span class="price-sm">$12.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/bJebJ12xdgyf8Fa8bR4Rq0c">Pick my 2 guides</a></div>
+        </div>
+        <div class="product bundle">
+          <span class="badge">Save $6.98</span>
+          <h4>Pick any 3 guides</h4>
+          <p>Choose your three guides at checkout.</p>
+          <div class="buy"><span class="price-sm">$16.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/28EeVd3Bhgyf6x2cs74Rq05">Pick my 3 guides</a></div>
+        </div>
+      </div>
+
+      <h4 class="group" id="g-office">Office, money and customers</h4>
+      <div class="grid-3 guides">
+        <div class="product tile" data-tile="d-admin">
+          <span class="tag">Administrative assistant / office manager</span>
+          <h4>Translate Your Admin Job</h4>
+          <p>Scheduling, records, supplies and front desk work, reworded for operations, IT and project jobs.</p>
+          <button type="button" class="link-btn" data-open="d-admin" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Admin Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/9B600j3BhbdVdZufEj4Rq0g" aria-label="Buy Translate Your Admin Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-bookkeeping">
+          <span class="tag">Bookkeeping / accounting</span>
+          <h4>Translate Your Bookkeeping Job</h4>
+          <p>Payables, payroll and reconciliations, reworded for audit, controls and finance jobs.</p>
+          <button type="button" class="link-btn" data-open="d-bookkeeping" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Bookkeeping Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/28EeVdefVdm3cVq1Nt4Rq0j" aria-label="Buy Translate Your Bookkeeping Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-bank">
+          <span class="tag">Bank teller / banking</span>
+          <h4>Translate Your Banking Job</h4>
+          <p>Transactions, ID checks and suspicious activity, reworded for AML, fraud and compliance jobs.</p>
+          <button type="button" class="link-btn" data-open="d-bank" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Banking Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/4gM4gzefVeq72gM77N4Rq0i" aria-label="Buy Translate Your Banking Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-hr">
+          <span class="tag">Human resources</span>
+          <h4>Translate Your HR Job</h4>
+          <p>Hiring, records and investigations, reworded for compliance, access and people operations jobs.</p>
+          <button type="button" class="link-btn" data-open="d-hr" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your HR Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/4gM14n8VB6XF08E0Jp4Rq0k" aria-label="Buy Translate Your HR Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-customer-service">
+          <span class="tag">Customer service / call center</span>
+          <h4>Translate Your Customer Service Job</h4>
+          <p>Calls, chats and counter work, reworded for fraud, compliance, help desk and office jobs.</p>
+          <button type="button" class="link-btn" data-open="d-customer-service" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Customer Service Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/eVq6oHb3Ja9Rg7CeAf4Rq0b" aria-label="Buy Translate Your Customer Service Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-retail">
+          <span class="tag">Retail / store manager</span>
+          <h4>Translate Your Retail Job</h4>
+          <p>Sales, staff, inventory and loss prevention, reworded for operations, fraud and office jobs.</p>
+          <button type="button" class="link-btn" data-open="d-retail" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Retail Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/14A7sL9ZF95NbRm4ZF4Rq0h" aria-label="Buy Translate Your Retail Job, $7.99">Buy now</a></div>
+        </div>
+      </div>
+
+      <h4 class="group" id="g-hands-on">Hands-on work</h4>
       <div class="grid-3 guides">
         <div class="product tile" data-tile="d-warehouse">
           <span class="tag">Warehouse</span>
@@ -116,19 +179,76 @@
           <button type="button" class="link-btn" data-open="d-truck" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Truck Driving Job</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/9B6aEXfjZ0zh3kQajZ4Rq07" aria-label="Buy Translate Your Truck Driving Job, $7.99">Buy now</a></div>
         </div>
+        <div class="product tile" data-tile="d-manufacturing">
+          <span class="tag">Manufacturing / production</span>
+          <h4>Translate Your Manufacturing Job</h4>
+          <p>Quality checks, safety and machine work, reworded for quality, planning and tech jobs.</p>
+          <button type="button" class="link-btn" data-open="d-manufacturing" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Manufacturing Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/5kQ28rfjZ3Lt5sYgIn4Rq0l" aria-label="Buy Translate Your Manufacturing Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-maintenance">
+          <span class="tag">Maintenance / facilities</span>
+          <h4>Translate Your Maintenance Job</h4>
+          <p>Repairs, building systems and safety, reworded for facilities, tech and planning jobs.</p>
+          <button type="button" class="link-btn" data-open="d-maintenance" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Maintenance Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/7sY6oHfjZeq73kQdwb4Rq0n" aria-label="Buy Translate Your Maintenance Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-security">
+          <span class="tag">Security guard / loss prevention</span>
+          <h4>Translate Your Security Job</h4>
+          <p>Patrols, access and incident reports, reworded for security operations and office jobs.</p>
+          <button type="button" class="link-btn" data-open="d-security" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Security Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/00waEXgo35TB2gM9fV4Rq0m" aria-label="Buy Translate Your Security Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-restaurant">
+          <span class="tag">Restaurant / food service</span>
+          <h4>Translate Your Restaurant Job</h4>
+          <p>Staff, cash, safety and rush-hour decisions, reworded for operations, office and compliance jobs.</p>
+          <button type="button" class="link-btn" data-open="d-restaurant" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Restaurant Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/6oU14n2xd4Px3kQ2Rx4Rq0o" aria-label="Buy Translate Your Restaurant Job, $7.99">Buy now</a></div>
+        </div>
+      </div>
+
+      <h4 class="group" id="g-service">Schools, healthcare and government</h4>
+      <div class="grid-3 guides">
+        <div class="product tile" data-tile="d-teacher">
+          <span class="tag">Teacher / educator</span>
+          <h4>Translate Your Teaching Job</h4>
+          <p>Lessons, records, parents and testing, reworded for training, office and compliance jobs.</p>
+          <button type="button" class="link-btn" data-open="d-teacher" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Teaching Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/3cIbJ1efVeq75sY77N4Rq0d" aria-label="Buy Translate Your Teaching Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-nurse">
+          <span class="tag">Nurse / healthcare</span>
+          <h4>Translate Your Nursing Job</h4>
+          <p>Charting, safety, privacy and patient care, reworded for office, compliance and health tech jobs.</p>
+          <button type="button" class="link-btn" data-open="d-nurse" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Nursing Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/cNiaEX8VB3Lt6x2dwb4Rq0e" aria-label="Buy Translate Your Nursing Job, $7.99">Buy now</a></div>
+        </div>
+        <div class="product tile" data-tile="d-government">
+          <span class="tag">Government worker</span>
+          <h4>Translate Your Government Job</h4>
+          <p>Claims, regulations and public service, reworded for private-sector and contractor jobs.</p>
+          <button type="button" class="link-btn" data-open="d-government" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Government Job</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/aFa6oH9ZFa9R3kQajZ4Rq0f" aria-label="Buy Translate Your Government Job, $7.99">Buy now</a></div>
+        </div>
+      </div>
+
+      <h4 class="group" id="g-fresh-start">Fresh starts and federal jobs</h4>
+      <div class="grid-3 guides four">
+        <div class="product tile" data-tile="d-returning">
+          <span class="tag">Returning after years away</span>
+          <h4>Returning to Work Resume Guide</h4>
+          <p>For parents, caregivers and anyone who’s been out of work for years. Covers the gap, too.</p>
+          <button type="button" class="link-btn" data-open="d-returning" aria-haspopup="dialog">See what's inside<span class="sr-only">: Returning to Work Resume Guide</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/14A00j8VB4Px3kQ8bR4Rq0p" aria-label="Buy Returning to Work Resume Guide, $7.99">Buy now</a></div>
+        </div>
         <div class="product tile" data-tile="d-military">
           <span class="tag">Military / veteran</span>
           <h4>Translate Your Military Service</h4>
           <p>Your service in plain civilian words, plus a list of military terms translated.</p>
           <button type="button" class="link-btn" data-open="d-military" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Military Service</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/eVq9AT9ZF2HpcVqgIn4Rq08" aria-label="Buy Translate Your Military Service, $7.99">Buy now</a></div>
-        </div>
-        <div class="product tile" data-tile="d-federal">
-          <span class="tag">Federal jobs</span>
-          <h4>Federal Job Resume Guide</h4>
-          <p>A two-page USAJOBS layout and a worksheet for matching the job announcement.</p>
-          <button type="button" class="link-btn" data-open="d-federal" aria-haspopup="dialog">See what's inside<span class="sr-only">: Federal Job Resume Guide</span></button>
-          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/3cIbJ17Rx4PxaNi9fV4Rq09" aria-label="Buy Federal Job Resume Guide, $7.99">Buy now</a></div>
         </div>
         <div class="product tile" data-tile="d-second-chance">
           <span class="tag">After incarceration</span>
@@ -137,30 +257,16 @@
           <button type="button" class="link-btn" data-open="d-second-chance" aria-haspopup="dialog">See what's inside<span class="sr-only">: Second Chance Resume Guide</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/4gM8wPgo30zhbRmgIn4Rq0a" aria-label="Buy Second Chance Resume Guide, $7.99">Buy now</a></div>
         </div>
-        <div class="product tile" data-tile="d-customer-service">
-          <span class="tag">Customer service / call center</span>
-          <h4>Translate Your Customer Service Job</h4>
-          <p>Calls, chats and counter work, reworded for fraud, compliance, help desk and office jobs.</p>
-          <button type="button" class="link-btn" data-open="d-customer-service" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Customer Service Job</span></button>
-          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/eVq6oHb3Ja9Rg7CeAf4Rq0b" aria-label="Buy Translate Your Customer Service Job, $7.99">Buy now</a></div>
+        <div class="product tile" data-tile="d-federal">
+          <span class="tag">Federal jobs</span>
+          <h4>Federal Job Resume Guide</h4>
+          <p>A two-page USAJOBS layout and a worksheet for matching the job announcement.</p>
+          <button type="button" class="link-btn" data-open="d-federal" aria-haspopup="dialog">See what's inside<span class="sr-only">: Federal Job Resume Guide</span></button>
+          <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/3cIbJ17Rx4PxaNi9fV4Rq09" aria-label="Buy Federal Job Resume Guide, $7.99">Buy now</a></div>
         </div>
       </div>
 
-      <div class="grid-2 bundles" style="margin-top: 24px">
-        <div class="product bundle">
-          <span class="badge">Save $2.99</span>
-          <h4>Pick any 2 guides</h4>
-          <p>Choose your two guides at checkout.</p>
-          <div class="buy"><span class="price-sm">$12.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/bJebJ12xdgyf8Fa8bR4Rq0c">Pick my 2 guides</a></div>
-        </div>
-        <div class="product bundle">
-          <span class="badge">Save $6.98</span>
-          <h4>Pick any 3 guides</h4>
-          <p>Choose your three guides at checkout.</p>
-          <div class="buy"><span class="price-sm">$16.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/28EeVd3Bhgyf6x2cs74Rq05">Pick my 3 guides</a></div>
-        </div>
-      </div>
-      <p class="notice" style="margin-top: 24px">Don't see your career? The <a href="https://buy.stripe.com/9B66oH0p5fub2gMgIn4Rq03">full Resume Kit</a> covers 16 careers for $19. Or <a href="mailto:info@carlabee.com?subject=Resume%20guide%20request">email me</a> and tell me which guide you'd like to see next.</p>
+      <p class="notice" style="margin-top: 32px">Worked in more than one field? The <a href="https://buy.stripe.com/9B66oH0p5fub2gMgIn4Rq03">full Resume Kit</a> covers 16 careers for $19. Don't see your job? <a href="mailto:info@carlabee.com?subject=Resume%20guide%20request">Email me</a> and tell me which guide you'd like to see next.</p>
     </div>
 
     <div class="more-products">
@@ -402,6 +508,266 @@
   </table>
   <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/eVq6oHb3Ja9Rg7CeAf4Rq0b">Buy this guide</a></div>
   <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-teacher" class="guide-dialog" aria-labelledby="t-teacher">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-teacher.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-teacher">Translate Your Teaching Job</h3>
+      <p class="who">For teachers, aides, substitutes and school staff who want a job in training, an office, compliance or tech.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like students per class or per day</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Taught 5th grade math and reading</td><td>Delivered structured training to [28] learners daily; measured outcomes against state standards</td></tr><tr><td>Reported suspected abuse as a mandated reporter</td><td>Identified risk indicators and escalated to authorities per legal reporting requirements</td></tr><tr><td>Helped other teachers with computers</td><td>Provided first-line technology support to coworkers</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/3cIbJ1efVeq75sY77N4Rq0d">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-nurse" class="guide-dialog" aria-labelledby="t-nurse">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-nurse.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-nurse">Translate Your Nursing Job</h3>
+      <p class="who">For nurses, CNAs, medical assistants and other healthcare workers who want to move away from the bedside.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like patients per shift</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Charted patient care in Epic</td><td>Maintained accurate, audit-ready electronic health records; protected PHI under HIPAA</td></tr><tr><td>Took part in Joint Commission surveys</td><td>Supported regulatory audits; prepared documentation demonstrating compliance</td></tr><tr><td>Noticed when something was off</td><td>Recognized early warning signs and escalated using established protocols</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/cNiaEX8VB3Lt6x2dwb4Rq0e">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-government" class="guide-dialog" aria-labelledby="t-government">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-government.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-government">Translate Your Government Job</h3>
+      <p class="who">For federal, state, county and city workers who are leaving government for a private company or contractor.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like cases or applications per month</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Processed benefit claims</td><td>Adjudicated [#] cases monthly by applying federal regulations and policy</td></tr><tr><td>Spotted suspicious applications</td><td>Identified fraud indicators and referred cases for investigation</td></tr><tr><td>Wrote the how-to guide</td><td>Created step-by-step procedures and job aids used by [#] staff</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/aFa6oH9ZFa9R3kQajZ4Rq0f">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-admin" class="guide-dialog" aria-labelledby="t-admin">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-admin.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-admin">Translate Your Admin Job</h3>
+      <p class="who">For administrative assistants, receptionists, secretaries and office managers ready for operations, projects, HR or tech.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like people you supported</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Set up new employees’ computers and accounts</td><td>Coordinated user onboarding and offboarding, including account provisioning and removal</td></tr><tr><td>Kept files organized</td><td>Maintained confidential records with document retention and access controls</td></tr><tr><td>Kept projects on schedule</td><td>Tracked tasks, owners and due dates for [#] projects at a time</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/9B600j3BhbdVdZufEj4Rq0g">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-retail" class="guide-dialog" aria-labelledby="t-retail">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-retail.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-retail">Translate Your Retail Job</h3>
+      <p class="who">For store managers, shift leads, cashiers and sales associates who want regular hours or a job off the sales floor.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like team size</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Worked on shrink and theft</td><td>Analyzed loss trends; implemented controls that reduced shrink by [#]%</td></tr><tr><td>Noticed odd refunds or gift card buys</td><td>Recognized possible fraud patterns and reported them to management</td></tr><tr><td>Made the schedule</td><td>Built weekly schedules for [#] staff within labor budget</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/14A7sL9ZF95NbRm4ZF4Rq0h">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-bank" class="guide-dialog" aria-labelledby="t-bank">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-bank.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-bank">Translate Your Banking Job</h3>
+      <p class="who">For tellers, personal bankers and branch staff who want to move into fraud, AML, compliance or operations.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like transactions per day</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Noticed when something seemed off</td><td>Identified suspicious activity and referred cases for SAR review</td></tr><tr><td>Talked a customer out of a scam</td><td>Recognized scam warning signs, slowed the transaction and escalated</td></tr><tr><td>Fixed account errors</td><td>Researched account errors and corrected them with full documentation</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/4gM4gzefVeq72gM77N4Rq0i">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-bookkeeping" class="guide-dialog" aria-labelledby="t-bookkeeping">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-bookkeeping.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-bookkeeping">Translate Your Bookkeeping Job</h3>
+      <p class="who">For bookkeepers, accounting clerks and payroll staff who want to move into audit, controls, finance or analysis.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like transactions or invoices per month</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Helped with the yearly audit</td><td>Prepared documentation and supported external auditors</td></tr><tr><td>Caught duplicate invoices</td><td>Identified duplicate and anomalous payments; prevented $[#] in losses</td></tr><tr><td>Made spreadsheets</td><td>Built Excel workbooks with formulas to track [cash, aging, budget]</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/28EeVdefVdm3cVq1Nt4Rq0j">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-hr" class="guide-dialog" aria-labelledby="t-hr">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-hr.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-hr">Translate Your HR Job</h3>
+      <p class="who">For HR assistants, recruiters, generalists and office staff who handle hiring, records and employee issues.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like employees you supported</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Offboarded employees</td><td>Ensured timely removal of system and building access at separation</td></tr><tr><td>Completed I-9s</td><td>Verified employment eligibility documentation in compliance with federal requirements</td></tr><tr><td>Handled employee complaints</td><td>Conducted intake and investigations; documented findings and outcomes</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/4gM14n8VB6XF08E0Jp4Rq0k">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-manufacturing" class="guide-dialog" aria-labelledby="t-manufacturing">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-manufacturing.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-manufacturing">Translate Your Manufacturing Job</h3>
+      <p class="who">For assemblers, machine operators, line leads and inspectors who want a job in quality, planning, safety or an office.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like units per shift</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Checked parts for defects</td><td>Performed quality inspections; identified nonconformances and documented findings</td></tr><tr><td>Stopped the line for a problem</td><td>Stopped production when quality was at risk and escalated per procedure</td></tr><tr><td>Came up with a better way</td><td>Suggested a change that reduced [scrap, time, steps] by [#]</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/5kQ28rfjZ3Lt5sYgIn4Rq0l">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-security" class="guide-dialog" aria-labelledby="t-security">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-security.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-security">Translate Your Security Job</h3>
+      <p class="who">For security officers, loss prevention staff and gate guards who want to move into operations, monitoring or cybersecurity.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like size of the site</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Responded to alarms</td><td>Triaged alarms by severity and escalated per post orders</td></tr><tr><td>Followed post orders</td><td>Executed documented security procedures with strict adherence</td></tr><tr><td>Issued badges or keys</td><td>Issued, tracked and collected badges and keys</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/00waEXgo35TB2gM9fV4Rq0m">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-maintenance" class="guide-dialog" aria-labelledby="t-maintenance">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-maintenance.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-maintenance">Translate Your Maintenance Job</h3>
+      <p class="who">For maintenance technicians, custodial leads, handymen and facilities staff who want to move up or move into tech.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like work orders per month</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Fixed things around the building</td><td>Resolved [#] work orders monthly through a computerized maintenance system</td></tr><tr><td>Installed door card readers and cameras</td><td>Installed and maintained access control and CCTV systems</td></tr><tr><td>Ordered parts</td><td>Managed parts inventory and ordered supplies within budget</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/7sY6oHfjZeq73kQdwb4Rq0n">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-restaurant" class="guide-dialog" aria-labelledby="t-restaurant">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-restaurant.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-restaurant">Translate Your Restaurant Job</h3>
+      <p class="who">For restaurant managers, shift leads, servers, cooks and food service staff who want a different schedule or a new field.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like guests per shift</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Ran a busy shift</td><td>Directed service for [#] guests per shift and adjusted staffing in real time</td></tr><tr><td>Passed health inspections</td><td>Maintained audit readiness; achieved passing health inspection scores</td></tr><tr><td>Trained new staff</td><td>Trained [#] team members on service, safety and systems</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/6oU14n2xd4Px3kQ2Rx4Rq0o">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-returning" class="guide-dialog" aria-labelledby="t-returning">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-returning.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-returning">Returning to Work Resume Guide</h3>
+      <p class="who">For stay-at-home parents, family caregivers and anyone going back to work after years away.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>How to list the gap in one simple line</li><li>What to say when they ask what you’ve been doing</li><li>Free ways to refresh your skills</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Managed the family budget</td><td>Managed a monthly budget, compared costs and paid bills on time</td></tr><tr><td>Helped with PTA or school events</td><td>Coordinated volunteers and activities for school events of up to [#] people</td></tr><tr><td>Took a free class</td><td>Completed [course name] and used it to [small project]</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/14A00j8VB4Px3kQ8bR4Rq0p">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 8 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
 </dialog>
 
 </main>
