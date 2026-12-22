@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Help | Carla Bee</title>
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">Carla Bee<span>.</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="./">← Back to home</a></nav>
+  </div>
+</header>
+
+<main class="page-main">
+  <p class="eyebrow">Order help</p>
+  <h1>Need help with your order?</h1>
+  <p class="lead">Didn't get your download, or something isn't working? Send me a message and I'll get back to you within 1 to 2 business days.</p>
+
+  <form class="card" action="https://formspree.io/f/mdabgkle" method="POST">
+    <input type="hidden" name="_subject" value="Order help request">
+    <input type="hidden" name="form" value="Order help">
+    <div class="two field">
+      <div><label for="name">Name</label><input id="name" type="text" name="name" required autocomplete="name"></div>
+      <div><label for="email">Email used at checkout</label><input id="email" type="email" name="email" required autocomplete="email"></div>
+    </div>
+    <div class="field">
+      <label for="product">What did you buy?</label>
+      <select id="product" name="product" style="width: 100%; font: inherit; font-size: 16px; padding: 14px; border: 1px solid #A8A399; border-radius: 8px; background: #fff">
+        <option>Translate Your Old Job: Resume Kit</option>
+        <option>Resume Review &amp; Update</option>
+        <option>Something else</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="message">How can I help?</label>
+      <textarea id="message" name="message" rows="5" required placeholder="Example: I paid for the kit but closed the page before downloading it."></textarea>
+    </div>
+    <button type="submit" class="btn btn-dark">Send message</button>
+  </form>
+
+  <p style="margin-top: 32px">You can also email <a href="mailto:info@carlabee.com" style="font-weight: 600">info@carlabee.com</a>.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap copyright">© 2026 CMB Enterprise Group LLC · <a href="refund-policy.html">Refund policy</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
+</footer>
+</body>
+</html>
