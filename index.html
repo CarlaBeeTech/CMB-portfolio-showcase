@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -95,6 +95,18 @@
           <a class="btn btn-outline" href="https://youtube.com/shorts/6voQ-oBGZBE" target="_blank" rel="noopener">Watch on YouTube</a>
         </div>
         <p class="small" style="margin-top: 16px">Presented by my AI avatar.</p>
+      </div>
+    </div>
+
+    <div id="breaking-into-it" class="product tile it-card" data-tile="d-it">
+      <img src="images/guide-it.jpg" alt="Cover of Breaking Into Information Technology (IT)" width="425" height="550" loading="lazy">
+      <div>
+        <p class="eyebrow">New: starter plan</p>
+        <h3>Breaking Into Information Technology (IT)</h3>
+        <p class="lead">Want to work in IT but don't know where to start? Find the part of IT that fits the work you already know, then follow a 90-day plan. No IT experience needed.</p>
+        <button type="button" class="link-btn" data-open="d-it" aria-haspopup="dialog">See what's inside<span class="sr-only">: Breaking Into Information Technology (IT)</span></button>
+        <div class="buy"><span class="price-sm">$14.99</span><a class="btn btn-honey" href="https://buy.stripe.com/28E14ngo3eq7cVqdwb4Rq0q" aria-label="Buy Breaking Into Information Technology (IT), $14.99">Get the starter plan</a></div>
+        <p class="small">14-page PDF, emailed to you within 24 hours. Sold separately from the pick-any bundles.</p>
       </div>
     </div>
 
@@ -389,6 +401,26 @@
     </div>
   </div>
 </section>
+
+<dialog id="d-it" class="guide-dialog" aria-labelledby="t-it">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-it.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-it">Breaking Into Information Technology (IT)</h3>
+      <p class="who">A starter plan for career changers who want an IT job and don't know which one, what to learn or what to pay for.</p>
+      <h4>What you get</h4>
+      <ul><li>A chart that matches your past work to 7 areas of IT</li><li>A 90-day plan for people who work full time</li><li>Where to learn for free, and which certifications are worth it</li><li>What to know about security clearances</li><li>21 project ideas, and how to show them on GitHub</li><li>Resume wording for people without an IT job title</li><li>3 AI prompts, interview answers and scams to avoid</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>If your work was mostly</th><th>Look at</th></tr></thead>
+    <tbody><tr><td>Rules, claims, audits, government or banking</td><td>Compliance, IT audit, privacy or fraud</td></tr><tr><td>Helping people, call centers, teaching or retail</td><td>Help desk, IT support or software training</td></tr><tr><td>Repairs, maintenance or driving</td><td>Field technician, data center or networking</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$14.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/28E14ngo3eq7cVqdwb4Rq0q">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 14 pages, emailed to you within 24 hours. No guide can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
 
 <dialog id="d-warehouse" class="guide-dialog" aria-labelledby="t-warehouse">
   <button type="button" class="close" data-close aria-label="Close">×</button>
