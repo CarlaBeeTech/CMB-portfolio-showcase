@@ -190,3 +190,4 @@ textarea { resize: vertical; line-height: 1.5; }
 }
 
 [hidden] { display: none !important; }
+.site-footer .wrap.copyright { display: block; }
