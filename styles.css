@@ -244,3 +244,5 @@ textarea { resize: vertical; line-height: 1.5; }
 .it-card .buy { margin-top: 16px; }
 .it-card .small { margin-top: 12px; }
 @media (max-width: 640px) { .it-card { grid-template-columns: 1fr; gap: 20px; } .it-card img { width: 150px; } }
+
+.product .hook, .guide-dialog .hook { font-weight: 600; color: var(--honey-text); margin: 4px 0 6px; }
