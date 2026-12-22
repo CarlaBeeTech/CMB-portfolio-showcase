@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send your resume | Carla Bee</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">Carla Bee<span>.</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="./">← Back to home</a></nav>
+  </div>
+</header>
+
+<main class="page-main">
+  <p class="ok">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6"></path></svg>
+    Payment received. Thank you!
+  </p>
+  <h1>Send your resume</h1>
+  <p class="lead">Upload your resume and tell me about the job you want. Use the same email you used at checkout so I can match your order. Your updated resume will arrive in 3 to 5 business days.</p>
+
+  <form class="card" action="https://formspree.io/f/mdabgkle" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="New resume review order">
+    <input type="hidden" name="form" value="Resume review">
+    <div class="two field">
+      <div><label for="name">Name</label><input id="name" type="text" name="name" required autocomplete="name"></div>
+      <div><label for="email">Email used at checkout</label><input id="email" type="email" name="email" required autocomplete="email"></div>
+    </div>
+    <div class="field">
+      <label for="resume">Your resume (Word or PDF)</label>
+      <input id="resume" type="file" name="resume" accept=".pdf,.doc,.docx">
+    </div>
+    <div class="field">
+      <label for="job">Link to a job posting you like (optional)</label>
+      <input id="job" type="url" name="job_posting" placeholder="https://">
+    </div>
+    <div class="field">
+      <label for="comments">Comments</label>
+      <textarea id="comments" name="comments" rows="6" placeholder="Tell me about the job you want, your past work, or anything I should know."></textarea>
+    </div>
+    <p class="small" style="margin-bottom: 20px">Please leave your Social Security number, date of birth and home address off your resume. Trouble uploading? Email your resume to <a href="mailto:info@carlabee.com">info@carlabee.com</a> instead.</p>
+    <button type="submit" class="btn btn-dark">Send my resume</button>
+  </form>
+
+  <p style="margin-top: 32px">Questions? Email <a href="mailto:info@carlabee.com" style="font-weight: 600">info@carlabee.com</a>.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap copyright">© 2026 CMB Enterprise Group LLC · <a href="refund-policy.html">Refund policy</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
+</footer>
+</body>
+</html>
