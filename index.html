@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -82,44 +82,66 @@
       </div>
     </div>
 
+    <div id="watch" class="card kit-video">
+      <video controls playsinline preload="metadata" poster="images/resume-kit-video-poster.jpg">
+        <source src="files/resume-kit-video.mp4" type="video/mp4">
+      </video>
+      <div class="info">
+        <p class="eyebrow">Watch first</p>
+        <h3>See what's inside the Resume Kit in about a minute</h3>
+        <p class="lead" style="margin: 16px 0 24px">Your resume may be speaking your old job's language. Here's how the kit helps you change that.</p>
+        <div class="btn-row">
+          <a class="btn btn-honey" href="https://buy.stripe.com/9B66oH0p5fub2gMgIn4Rq03">Get the Resume Kit · $19</a>
+          <a class="btn btn-outline" href="https://youtube.com/shorts/6voQ-oBGZBE" target="_blank" rel="noopener">Watch on YouTube</a>
+        </div>
+        <p class="small" style="margin-top: 16px">Presented by my AI avatar.</p>
+      </div>
+    </div>
+
     <div id="guides" class="more-products">
       <h3>Resume guides for one career</h3>
       <p class="lead" style="margin-bottom: 24px">Only need help with one job? Each guide has 24 examples, 2 AI prompts and a list of jobs to search for. PDF, emailed to you within 24 hours.</p>
       <div class="grid-3 guides">
-        <div class="product">
+        <div class="product tile" data-tile="d-warehouse">
           <span class="tag">Warehouse</span>
           <h4>Translate Your Warehouse Job</h4>
           <p>Picking, inventory, forklift and shipping work, reworded for office, logistics and tech jobs.</p>
+          <button type="button" class="link-btn" data-open="d-warehouse" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Warehouse Job</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/6oUdR91t91Dl3kQgIn4Rq06" aria-label="Buy Translate Your Warehouse Job, $7.99">Buy now</a></div>
         </div>
-        <div class="product">
+        <div class="product tile" data-tile="d-truck">
           <span class="tag">Truck driver / CDL</span>
           <h4>Translate Your Truck Driving Job</h4>
           <p>Logs, inspections, routes and freight, reworded for safety, dispatch and office jobs.</p>
+          <button type="button" class="link-btn" data-open="d-truck" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Truck Driving Job</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/9B6aEXfjZ0zh3kQajZ4Rq07" aria-label="Buy Translate Your Truck Driving Job, $7.99">Buy now</a></div>
         </div>
-        <div class="product">
+        <div class="product tile" data-tile="d-military">
           <span class="tag">Military / veteran</span>
           <h4>Translate Your Military Service</h4>
           <p>Your service in plain civilian words, plus a list of military terms translated.</p>
+          <button type="button" class="link-btn" data-open="d-military" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Military Service</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/eVq9AT9ZF2HpcVqgIn4Rq08" aria-label="Buy Translate Your Military Service, $7.99">Buy now</a></div>
         </div>
-        <div class="product">
+        <div class="product tile" data-tile="d-federal">
           <span class="tag">Federal jobs</span>
           <h4>Federal Job Resume Guide</h4>
           <p>A two-page USAJOBS layout and a worksheet for matching the job announcement.</p>
+          <button type="button" class="link-btn" data-open="d-federal" aria-haspopup="dialog">See what's inside<span class="sr-only">: Federal Job Resume Guide</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/3cIbJ17Rx4PxaNi9fV4Rq09" aria-label="Buy Federal Job Resume Guide, $7.99">Buy now</a></div>
         </div>
-        <div class="product">
+        <div class="product tile" data-tile="d-second-chance">
           <span class="tag">After incarceration</span>
           <h4>Second Chance Resume Guide</h4>
           <p>How to list work and training done inside, and what to say when they ask about your record.</p>
+          <button type="button" class="link-btn" data-open="d-second-chance" aria-haspopup="dialog">See what's inside<span class="sr-only">: Second Chance Resume Guide</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/4gM8wPgo30zhbRmgIn4Rq0a" aria-label="Buy Second Chance Resume Guide, $7.99">Buy now</a></div>
         </div>
-        <div class="product">
+        <div class="product tile" data-tile="d-customer-service">
           <span class="tag">Customer service / call center</span>
           <h4>Translate Your Customer Service Job</h4>
           <p>Calls, chats and counter work, reworded for fraud, compliance, help desk and office jobs.</p>
+          <button type="button" class="link-btn" data-open="d-customer-service" aria-haspopup="dialog">See what's inside<span class="sr-only">: Translate Your Customer Service Job</span></button>
           <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/eVq6oHb3Ja9Rg7CeAf4Rq0b" aria-label="Buy Translate Your Customer Service Job, $7.99">Buy now</a></div>
         </div>
       </div>
@@ -244,27 +266,6 @@
   </div>
 </section>
 
-<section id="watch" class="section">
-  <div class="wrap">
-    <p class="eyebrow">Life Tips with Carla Bee</p>
-    <h2 style="margin-bottom: 16px">Watch and learn</h2>
-    <p class="lead" style="margin-bottom: 32px">Start here: what's inside the Translate Your Old Job Resume Kit, in about a minute.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-      <video controls playsinline preload="metadata" poster="images/resume-kit-video-poster.jpg" style="width: 100%; max-width: 340px; aspect-ratio: 9 / 16; border-radius: 16px; background: #1a1a1a">
-        <source src="files/resume-kit-video.mp4" type="video/mp4">
-      </video>
-      <div style="flex: 1 1 320px">
-        <p class="lead" style="margin-bottom: 24px">Short, practical tips on careers and everyday life.</p>
-        <div class="btn-row">
-          <a class="btn btn-honey" href="#shop">Get the Resume Kit</a>
-          <a class="btn btn-dark" href="https://youtube.com/shorts/6voQ-oBGZBE" target="_blank" rel="noopener">Watch on YouTube</a>
-        </div>
-        <p class="small" style="margin-top: 16px">Presented by my AI avatar.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="services" class="services section">
   <div class="wrap">
     <h2>Local services in Kansas City</h2>
@@ -282,6 +283,126 @@
     </div>
   </div>
 </section>
+
+<dialog id="d-warehouse" class="guide-dialog" aria-labelledby="t-warehouse">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-warehouse.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-warehouse">Translate Your Warehouse Job</h3>
+      <p class="who">For pickers, packers, forklift operators, receivers and shipping clerks who want an office, logistics or tech job.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like orders per shift</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Did cycle counts</td><td>Conducted inventory audits; investigated and resolved count discrepancies</td></tr><tr><td>Checked in shipments</td><td>Verified inbound shipments against purchase orders; documented shortages and damage</td></tr><tr><td>Fixed scanner or printer problems</td><td>Resolved common scanner and label printer problems; escalated the rest to IT</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/6oUdR91t91Dl3kQgIn4Rq06">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-truck" class="guide-dialog" aria-labelledby="t-truck">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-truck.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-truck">Translate Your Truck Driving Job</h3>
+      <p class="who">For local, regional and over-the-road drivers who want to move into safety, dispatch, compliance or office work.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like stops per week</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Kept my logbook / ELD</td><td>Maintained accurate electronic logs in compliance with FMCSA Hours of Service rules</td></tr><tr><td>Did pre-trip inspections</td><td>Performed daily inspections and documented defects per DOT requirements</td></tr><tr><td>Talked with dispatch all day</td><td>Coordinated with dispatch on schedules, delays and route changes</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/9B6aEXfjZ0zh3kQajZ4Rq07">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-military" class="guide-dialog" aria-labelledby="t-military">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-military.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-military">Translate Your Military Service</h3>
+      <p class="who">For veterans and service members who want civilian employers to understand what they did.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A list of military words and what to say instead</li><li>A full resume entry, before and after</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Squad leader</td><td>Led a team of [#]; assigned work, coached performance and enforced standards</td></tr><tr><td>Stood guard or gate duty</td><td>Enforced access control; verified identification for people and vehicles</td></tr><tr><td>Briefed the commander</td><td>Presented status, risks and recommendations to senior leaders</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/eVq9AT9ZF2HpcVqgIn4Rq08">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-federal" class="guide-dialog" aria-labelledby="t-federal">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-federal.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-federal">Federal Job Resume Guide</h3>
+      <p class="who">For anyone applying on USAJOBS, whether it's your first federal job or your next one.</p>
+      <h4>What you get</h4>
+      <ul><li>24 examples that turn vague lines into specific ones</li><li>The two-page resume rules in plain language</li><li>A two-page layout to follow</li><li>A worksheet for matching the job announcement</li><li>Federal job titles to search for</li><li>2 AI prompts that check your work, plus a final checklist</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Too vague</th><th>Shows the experience</th></tr></thead>
+    <tbody><tr><td>Helped customers</td><td>Interviewed [#] people per day to gather facts and explain requirements</td></tr><tr><td>Kept files</td><td>Maintained [#] confidential files according to records retention rules</td></tr><tr><td>Checked for mistakes</td><td>Audited [#] files per month, corrected errors and reported trends to the supervisor</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/3cIbJ17Rx4PxaNi9fV4Rq09">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-second-chance" class="guide-dialog" aria-labelledby="t-second-chance">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-second-chance.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-second-chance">Second Chance Resume Guide</h3>
+      <p class="who">For people coming home from incarceration, and the family, friends and programs helping them.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>How to list work and training done inside</li><li>What to say when they ask about your record</li><li>Free programs and hiring rules worth knowing</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts, including interview practice</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Worked in the kitchen</td><td>Prepared meals for [#] people daily, following food safety and sanitation standards</td></tr><tr><td>Worked in the commissary</td><td>Filled orders, tracked inventory and reconciled counts</td></tr><tr><td>Tutored for the GED</td><td>Tutored [#] learners one-on-one in [math, reading, writing]</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/4gM8wPgo30zhbRmgIn4Rq0a">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-customer-service" class="guide-dialog" aria-labelledby="t-customer-service">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/guide-customer-service.jpg" alt="" width="425" height="550" loading="lazy">
+    <div>
+      <h3 id="t-customer-service">Translate Your Customer Service Job</h3>
+      <p class="who">For call center, chat, front counter and remote reps who want a job in fraud, compliance, help desk or an office.</p>
+      <h4>What you get</h4>
+      <ul><li>24 before-and-after resume examples</li><li>A full resume entry, before and after</li><li>Where to find your numbers, like calls per day</li><li>6 kinds of jobs to look for, with search words</li><li>2 AI prompts to help you write the rest</li><li>A quick checklist before you apply</li></ul>
+    </div>
+  </div>
+  <h4>A peek inside</h4>
+  <table>
+    <thead><tr><th>Before</th><th>After</th></tr></thead>
+    <tbody><tr><td>Verified callers before helping them</td><td>Performed identity verification to prevent fraud and unauthorized access</td></tr><tr><td>Dealt with angry customers</td><td>De-escalated tense situations and documented resolutions per policy</td></tr><tr><td>Took supervisor calls</td><td>Handled escalated issues for the team and resolved them within policy</td></tr></tbody>
+  </table>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/eVq6oHb3Ja9Rg7CeAf4Rq0b">Buy this guide</a></div>
+  <p class="small">PDF with a cover and 7 pages, emailed to you within 24 hours. No resume can guarantee a job. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
 
 </main>
 
@@ -318,6 +439,15 @@ document.getElementById('free-form').addEventListener('submit', async function (
     btn.disabled = false; btn.textContent = 'Send it to me';
     alert('Something went wrong. Please try again, or email info@carlabee.com.');
   }
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var o = e.target.closest('[data-open]');
+  if (o) { document.getElementById(o.dataset.open).showModal(); return; }
+  var t = e.target.closest('[data-tile]');
+  if (t && !e.target.closest('a')) { document.getElementById(t.dataset.tile).showModal(); return; }
+  if (e.target.closest('[data-close]') || e.target.matches('dialog')) e.target.closest('dialog').close();
 });
 </script>
 <script data-goatcounter="https://carlabee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
