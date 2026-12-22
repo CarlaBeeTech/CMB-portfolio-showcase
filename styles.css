@@ -188,3 +188,5 @@ textarea { resize: vertical; line-height: 1.5; }
   .featured { gap: 28px; }
   .featured .cover { max-width: none; aspect-ratio: 4 / 3; }
 }
+
+[hidden] { display: none !important; }
