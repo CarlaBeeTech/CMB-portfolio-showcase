@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your own micro drama | AI Reel Studio early access</title>
+<meta name="description" content="Join the early access list for a simple app that turns your story into a micro drama: short, vertical video episodes. Made for beginners.">
+<meta name="theme-color" content="#15110d">
+<meta property="og:title" content="AI Reel Studio early access">
+<meta property="og:description" content="Join the early access list for a simple app that turns your story into a micro drama: short, vertical video episodes. Made for beginners.">
+<meta property="og:url" content="https://www.carlabee.com/ai-reel-studio-early-access.html">
+<meta property="og:image" content="https://www.carlabee.com/reel-icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/reel-icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/reel-icon-192.png">
+<link rel="apple-touch-icon" href="/reel-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css">
+<style>
+form{display:grid;gap:20px;max-width:560px}
+label,legend{font-weight:600;color:var(--text);display:block;margin-bottom:6px}
+input[type=text],input[type=email],textarea{width:100%;font:inherit;color:var(--text);background:var(--panel);border:1px solid #85776a;border-radius:9px;padding:12px 14px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:2px}
+fieldset{border:0} fieldset label{font-weight:400;color:var(--soft);display:flex;gap:10px;align-items:center;padding:6px 0;margin:0}
+input[type=radio]{width:20px;height:20px;accent-color:var(--gold);flex:none}
+button.btn{border:0;font:600 17px Inter,system-ui,sans-serif;cursor:pointer;justify-self:start} button[disabled]{opacity:.6}
+.small{font-size:15px} .hp{position:absolute;left:-9999px} #msg{color:var(--text)} #msg:empty{display:none}
+.turn{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.turn h3{color:var(--gold)} .turn img{border-radius:12px;border:1px solid var(--line)}
+.words p{font-size:18px;color:var(--text)}
+.av{width:100%;height:auto;aspect-ratio:9/16;background:#000;display:block;max-width:min(340px,100%);justify-self:center}
+.demo{margin-top:28px} .step{border-top:1px solid var(--line);padding:26px 0} .step h3:focus{outline:none}
+.paper{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:12px 0 20px;max-width:680px} .paper p{color:var(--text)} .paper p+p{margin-top:10px}
+.cards{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:20px 0 24px} .cards img{border-radius:10px} .cards h4{font:700 17px "Space Grotesk",sans-serif;margin:12px 0 4px} .cards p{font-size:15px;line-height:1.5;margin-bottom:6px}
+.ep video{width:100%;max-width:340px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#000;display:block;justify-self:center}
+.js .step[hidden]{display:none} .go,.again{display:none} .js .go,.js .again{display:inline-block} .js .go[hidden]{display:none}
+button.alt{background:none;border:1px solid var(--line)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.js .show .cards li{animation:up .5s both} .js .show .cards li:nth-child(2){animation-delay:.35s} .js .show .cards li:nth-child(3){animation-delay:.7s} .js .show .cards li:nth-child(4){animation-delay:1.05s} .js .show .cards li:nth-child(5){animation-delay:1.4s} .js .show .cards li:nth-child(6){animation-delay:1.75s}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){.js .show .cards li{animation:none}}
+@media(max-width:760px){.cards{grid-template-columns:1fr 1fr;gap:18px 14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="ai-reel-studio.html"><img src="reel-icon-192.png" width="44" height="44" alt="">AI Reel Studio</a>
+<nav aria-label="Main"><a href="ai-reel-studio.html">Overview</a><a href="ai-reel-studio-how-it-works.html">How it works</a><a href="ai-reel-studio-support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></div></header>
+<main>
+<section><div class="wrap two"><div>
+<h1>Turn your story into a micro drama</h1>
+<p class="lead">Micro dramas, also called short dramas, are stories told in quick, vertical episodes made for your phone. I'm planning a simple version of AI Reel Studio that helps beginners make their own episodes, about a minute each, with pictures, a narrator and captions.</p>
+<div class="btns"><a class="btn" href="#sample">Try the sample</a><a class="btn alt" href="#join">Join the early access list</a></div>
+<p class="small" style="margin-top:14px">It isn't for sale yet. Joining is free, and you'll hear from me first if it opens.</p>
+</div><div class="turn"><div class="words"><h3>You write</h3><p>Midnight in a luxury penthouse. The elevator opens and Celeste walks in wearing a crimson gown.</p></div>
+<div class="scene"><h3>You get a scene</h3><img src="images/reel-sample-1.jpg" width="540" height="960" alt="A scene from Mae's House: Celeste in a crimson gown stepping out of a gold elevator"></div></div></div></section>
+<section><div class="wrap two"><video class="shot av" controls playsinline preload="none" width="720" height="1280" poster="images/reel-early-access-video-poster.jpg" aria-label="Carla Bee's AI avatar explains the app, 27 seconds, with captions"><source src="files/reel-early-access-video.mp4" type="video/mp4"></video>
+<div><h2>What the app does</h2>
+<p>You type or paste your story. If you only have an idea, the plan is for the app to help you write it.</p>
+<p style="margin-top:12px">The app splits the story into scenes, makes the pictures, and adds a narrator and captions. Then you download your episode.</p>
+<p class="small" style="margin-top:16px">The host in this video is my AI avatar.</p></div></div></section>
+<section id="sample"><div class="wrap"><h2>Try the sample</h2>
+<p>This is a shortened scene from Mae's House, a vertical drama I make with the full app. Click through to see how a story becomes a video.</p>
+<div class="demo">
+<div class="step"><h3 id="d1">1. The story</h3><div class="paper"><p>Midnight in a luxury penthouse. The elevator opens and Celeste walks in wearing a crimson gown.</p><p>RUTH: Everyone, meet my daughter. Celeste Sterling.</p><p>CELESTE: So this is Mama's other family. Smaller than I pictured.</p><p>DENISE: And I pictured money buying better manners.</p><p>CELESTE: Money bought your mother's house. Ask her whose name is on the deed.</p><p>Denise has no answer. Neither does Mae.</p></div>
+<button class="btn go" type="button" data-next="s2">Plan the scenes</button></div>
+<div class="step" id="s2"><h3 tabindex="-1">2. The scenes</h3><p>The app picks the moments and writes a picture description and a spoken line for each one. You can edit them.</p><ol class="cards"><li><img src="images/reel-sample-1.jpg" width="540" height="960" loading="lazy" alt="Celeste in a crimson gown, standing in a gold elevator"><h4>Scene 1</h4><p><strong>Picture:</strong> Celeste in a crimson gown, standing in a gold elevator.</p><p><strong>Narrator:</strong> At midnight, the penthouse elevator opened.</p></li><li><img src="images/reel-sample-2.jpg" width="540" height="960" loading="lazy" alt="Ruth in black velvet, raising a champagne glass"><h4>Scene 2</h4><p><strong>Picture:</strong> Ruth in black velvet, raising a champagne glass.</p><p><strong>Ruth:</strong> “Everyone, meet my daughter. Celeste Sterling.”</p></li><li><img src="images/reel-sample-3.jpg" width="540" height="960" loading="lazy" alt="Celeste looking the family over"><h4>Scene 3</h4><p><strong>Picture:</strong> Celeste looking the family over.</p><p><strong>Celeste:</strong> “So this is Mama's other family. Smaller than I pictured.”</p></li><li><img src="images/reel-sample-4.jpg" width="540" height="960" loading="lazy" alt="Denise by the gold bar cart, staring back"><h4>Scene 4</h4><p><strong>Picture:</strong> Denise by the gold bar cart, staring back.</p><p><strong>Denise:</strong> “And I pictured money buying better manners.”</p></li><li><img src="images/reel-sample-5.jpg" width="540" height="960" loading="lazy" alt="Close-up of Celeste with a cool smile"><h4>Scene 5</h4><p><strong>Picture:</strong> Close-up of Celeste with a cool smile.</p><p><strong>Celeste:</strong> “Money bought your mother's house. Ask her whose name is on the deed.”</p></li><li><img src="images/reel-sample-6.jpg" width="540" height="960" loading="lazy" alt="Mae alone on the sofa, holding an envelope"><h4>Scene 6</h4><p><strong>Picture:</strong> Mae alone on the sofa, holding an envelope.</p><p><strong>Narrator:</strong> Denise had no answer. Neither did Mae.</p></li></ol>
+<button class="btn go" type="button" data-next="s3">Make the episode</button></div>
+<div class="step" id="s3"><h3 tabindex="-1">3. The episode</h3><div class="two ep"><video controls playsinline preload="none" width="720" height="1280" poster="images/reel-sample-1.jpg" aria-label="Sample from Mae's House, 20 seconds, with voices and captions"><source src="files/reel-sample-maes-house.mp4" type="video/mp4"></video>
+<div><p>That's a story turned into a 20-second video.</p><p class="small" style="margin-top:12px"><strong>Made with the full version.</strong> The beginner version is planned to start with slow-zoom pictures, a narrator and captions. Talking faces with character voices, like these, are planned as an optional extra that raises your AI service costs.</p><div class="btns"><a class="btn" href="#join">Join the early access list</a><button class="btn alt again" type="button">Start over</button></div></div></div></div>
+</div>
+<p class="small" style="margin-top:22px">This sample was made ahead of time, so it appears right away. Making a real episode takes longer, and you check the scenes as you go.</p>
+</div></section>
+<section><div class="wrap"><h2>How it would work</h2><ol class="steps">
+<li><h3>Paste your story, or get help writing it</h3><p>Bring a finished story, or start with a few sentences. The planned “Help me write it” button would turn your idea into a short episode you can edit.</p>
+<img class="shot" src="images/reel-new-story.jpg" width="1080" height="1094" loading="lazy" alt="The New reel screen in the full AI Reel Studio, with a title, visual style, character description and story filled in"><p class="small" style="margin-top:10px">Type or paste your story here. The app plans the scenes for you.</p></li>
+<li><h3>Describe your characters once</h3><p>Use the same character descriptions in every episode, so your cast looks as consistent as possible.</p></li>
+<li><h3>Pick a look and a narrator</h3><p>Choose a visual style and a voice. The app makes the pictures, adds gentle movement and puts captions on screen.</p></li>
+<li><h3>Download your episode</h3><p>Save the finished video and post it wherever you like.</p></li>
+</ol></div></section>
+<section><div class="wrap two" style="align-items:start"><div><h2>Why I'm making it</h2>
+<p>I'm Carla Bee. I built the full AI Reel Studio to make my own micro dramas, and I use it for my channels. It does more than a beginner needs, so I'm planning a smaller version with just the parts that get an episode finished.</p></div>
+<div><h2>Good to know</h2><ul>
+<li>This version is for short vertical videos, about a minute per episode. It won't make long videos, but you can tell a longer story across several episodes.</li>
+<li>The sample and the app screen come from the full version. The beginner version will look simpler. Its standard style is slow-zoom pictures with a narrator, with talking faces planned as an option you can turn on for the scenes you choose.</li>
+<li>The plan is for you to use your own accounts with the AI services that make the pictures and voices. You'd pay those services directly, on top of the price of the app. Talking faces would cost more than still pictures.</li>
+<li>The price isn't set, and plans may change based on what people on the list need.</li></ul></div></div></section>
+<section id="join"><div class="wrap"><h2>Join the early access list</h2>
+<p style="margin-bottom:26px">Your answers help me decide what to build first.</p>
+<form id="early" action="https://formspree.io/f/mdabgkle" method="POST">
+<input type="hidden" name="_subject" value="AI Reel Studio early access signup">
+<input type="hidden" name="form" value="AI Reel Studio early access">
+<div class="hp" aria-hidden="true"><label>Leave this blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<div><label for="name">First name</label><input id="name" name="name" type="text" autocomplete="given-name" required></div>
+<div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="story">What micro drama do you want to make? (optional)</label><textarea id="story" name="story"></textarea></div>
+<fieldset><legend>Have you made videos before?</legend>
+<label><input type="radio" name="experience" value="Never" required>Not yet</label>
+<label><input type="radio" name="experience" value="A few">A few</label>
+<label><input type="radio" name="experience" value="Regularly">I post regularly</label></fieldset>
+<fieldset><legend>Would you pay to try an early version?</legend>
+<label><input type="radio" name="paid_beta" value="Yes" required>Yes, if the price is fair</label>
+<label><input type="radio" name="paid_beta" value="Maybe">Maybe, I'd want to see it first</label>
+<label><input type="radio" name="paid_beta" value="No">No, only if it's free</label></fieldset>
+<button class="btn" type="submit">Join the list</button>
+<p id="msg" role="status"></p>
+<p class="small">I'll only use your email for AI Reel Studio news. Ask me to remove you at any time. See the <a href="privacy.html">Privacy Policy</a>.</p>
+</form></div></section>
+</main>
+<footer><div class="wrap"><nav aria-label="Footer"><a href="ai-reel-studio.html">Overview</a><a href="ai-reel-studio-how-it-works.html">How it works</a><a href="ai-reel-studio-support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:info@carlabee.com">info@carlabee.com</a><a href="./">carlabee.com</a></nav>
+<p>© 2026 CMB Enterprise Group LLC · Kansas City, MO. AI Reel Studio is not affiliated with or endorsed by TikTok, YouTube or Facebook.</p></div></footer>
+<script data-goatcounter="https://carlabee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var d=document.querySelector('.demo'),v=d.querySelector('video'),later=[].slice.call(d.querySelectorAll('.step[id]'));
+  d.classList.add('js');
+  function reset(){later.forEach(function(x){x.hidden=true;x.classList.remove('show')});d.querySelectorAll('.go').forEach(function(b){b.hidden=false});v.pause();v.currentTime=0}
+  reset();
+  document.addEventListener('play',function(e){document.querySelectorAll('video').forEach(function(x){if(x!==e.target)x.pause()})},true);
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.go');
+    if(b){var n=document.getElementById(b.dataset.next);b.hidden=true;n.hidden=false;n.classList.add('show');var h=n.querySelector('h3');h.focus({preventScroll:true});n.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});if(n.id==='s3'){var p=v.play();if(p)p.catch(function(){})}}
+    else if(e.target.closest('.again')){reset();document.getElementById('sample').scrollIntoView();d.querySelector('.go').focus({preventScroll:true})}
+  });
+})();
+document.getElementById('early').addEventListener('submit',async function(e){
+  e.preventDefault();var f=e.target,b=f.querySelector('button'),m=document.getElementById('msg');
+  b.disabled=true;m.textContent='Sending…';
+  try{var r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;
+    f.reset();m.textContent="You're on the list. I'll email you when there's news.";
+  }catch(x){m.innerHTML='That didn\'t go through. Please try again, or email <a href="mailto:info@carlabee.com">info@carlabee.com</a>.';}
+  b.disabled=false;
+});
+</script>
+</body>
+</html>
