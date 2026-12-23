@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Carla Bee</title>
+<meta name="robots" content="noindex">
+<script>
+// carlabee.com/DRAMA or carlabee.com/drama/ should work like carlabee.com/drama
+(function(){
+  var p=location.pathname,to=p.toLowerCase().replace(/\/+$/,"");
+  if(to&&to.charAt(1)!=="/"&&to!==p)location.replace(to+location.search+location.hash);
+  else document.documentElement.className="show";
+})();
+</script>
+<noscript><style>main{visibility:visible!important}</style></noscript>
+<link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#1b1b1b;color:#fff;font:400 18px/1.6 Inter,system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px}
+main{max-width:560px;visibility:hidden} .show main{visibility:visible}
+h1{font:700 clamp(34px,7vw,52px)/1.1 "Space Grotesk",sans-serif;margin-bottom:16px}
+p{color:#d6d3cc;margin-bottom:26px}
+a{color:#e8b03a} .btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{background:#e8b03a;color:#1b1b1b;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:8px}
+.btn.alt{background:none;color:#fff;border:1px solid #77736a}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<h1>That page isn't here</h1>
+<p>The address may have a typo, or the page may have moved. Try one of these, or email <a href="mailto:info@carlabee.com">info@carlabee.com</a>.</p>
+<div class="btns"><a class="btn" href="/">Go to carlabee.com</a><a class="btn alt" href="/ai-reel-studio-early-access.html">AI Reel Studio</a><a class="btn alt" href="/help.html">Order help</a></div>
+</main>
+</body>
+</html>
