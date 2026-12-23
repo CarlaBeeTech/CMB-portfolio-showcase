@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -431,6 +431,15 @@
       <p class="who">A starter plan for career changers who want an IT job and don't know which one, what to learn or what to pay for.</p>
       <h4>What you get</h4>
       <ul><li>A chart that matches your past work to 7 areas of IT</li><li>A 90-day plan for people who work full time</li><li>Where to learn for free, and which certifications are worth it</li><li>What to know about security clearances</li><li>21 project ideas, and how to show them on GitHub</li><li>Resume wording for people without an IT job title</li><li>3 AI prompts, interview answers and scams to avoid</li></ul>
+    </div>
+  </div>
+  <div class="guide-video">
+    <video controls playsinline preload="metadata" width="720" height="1280" poster="images/it-guide-video-poster.jpg" aria-label="Carla Bee explains where to start in IT (47 seconds, with captions)">
+      <source src="files/it-guide-video.mp4" type="video/mp4">
+    </video>
+    <div>
+      <h4>Watch the video</h4>
+      <p>New to IT and not sure where you fit? Here's where to start, in under a minute.</p>
     </div>
   </div>
   <h4>A peek inside</h4>
@@ -885,6 +894,9 @@ document.addEventListener('click', function (e) {
   var t = e.target.closest('[data-tile]');
   if (t && !e.target.closest('a')) { document.getElementById(t.dataset.tile).showModal(); return; }
   if (e.target.closest('[data-close]') || e.target.matches('dialog')) e.target.closest('dialog').close();
+});
+document.querySelectorAll('.guide-dialog').forEach(function (d) {
+  d.addEventListener('close', function () { d.querySelectorAll('video').forEach(function (v) { v.pause(); }); });
 });
 </script>
 <script data-goatcounter="https://carlabee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

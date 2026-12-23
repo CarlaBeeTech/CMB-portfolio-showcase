@@ -153,6 +153,9 @@ a:hover { color: var(--honey-text); }
 .guide-dialog th { text-align: left; font-size: 14px; background: var(--sand); }
 .guide-dialog th, .guide-dialog td { padding: 10px 12px; border: 1px solid var(--line); vertical-align: top; }
 .guide-dialog td:first-child { width: 36%; color: var(--muted); }
+.guide-video { display: flex; gap: 28px; align-items: center; margin-top: 24px; padding: 20px; border-radius: 16px; background: var(--sand); }
+.guide-video video { flex: 0 0 200px; width: 200px; height: auto; aspect-ratio: 9 / 16; border-radius: 12px; background: var(--ink); }
+.guide-video h4 { margin-top: 0; }
 .guide-dialog .buy { display: flex; align-items: center; gap: 20px; margin: 24px 0 12px; }
 
 /* Free band */
@@ -226,6 +229,8 @@ textarea { resize: vertical; line-height: 1.5; }
   .guide-dialog .close { margin: -12px -4px 0 0; }
   .guide-dialog .top { flex-direction: column; gap: 16px; }
   .guide-dialog img { flex-basis: auto; width: 130px; }
+  .guide-video { flex-direction: column-reverse; align-items: stretch; gap: 12px; }
+  .guide-video video { flex-basis: auto; width: 100%; max-width: 240px; margin: 0 auto; }
   .kit-video video { flex-basis: 100%; margin: 0 auto; }
   .card { padding: 24px; }
   .section { padding: 64px 0; }
