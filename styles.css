@@ -253,3 +253,33 @@ textarea { resize: vertical; line-height: 1.5; }
 @media (max-width: 640px) { .it-card { grid-template-columns: 1fr; gap: 20px; } .it-card img { width: 150px; } }
 
 .product .hook, .guide-dialog .hook { font-weight: 600; color: var(--honey-text); margin: 4px 0 6px; }
+
+/* Free resume example pages */
+.ex-hero { padding: 72px 0 80px; }
+.ex-hero h1 { font-size: clamp(34px, 5vw, 54px); }
+.ex-hero p:not(.eyebrow) { max-width: 700px; }
+.ex-wrap { max-width: 900px; margin: 0 auto; padding: 64px 24px; }
+.ex-wrap > section { margin-bottom: 56px; }
+.ex-wrap > section:last-child { margin-bottom: 0; }
+.ex-wrap h2 { font-size: 30px; margin-bottom: 12px; }
+.ex-wrap li { margin-bottom: 8px; }
+.ex-table { width: 100%; border-collapse: collapse; margin-top: 20px; background: #fff; }
+.ex-table th { text-align: left; font-size: 15px; background: var(--sand); }
+.ex-table th, .ex-table td { padding: 14px 16px; border: 1px solid var(--line); vertical-align: top; }
+.ex-table td:first-child { width: 36%; color: var(--muted); }
+.ex-video { margin: 0 0 56px; }
+.ex-skills { columns: 2; padding-left: 20px; }
+.ex-guide { display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: start; border: 2px solid var(--honey); scroll-margin-top: 20px; }
+.ex-guide img { width: 100%; height: auto; border-radius: 10px; }
+.ex-guide .hook { font-weight: 600; color: var(--honey-text); margin-bottom: 12px; }
+.ex-guide ul { padding-left: 20px; margin: 0; }
+.ex-guide .buy { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin: 20px 0 12px; }
+.ex-faq h3 { font-size: 20px; margin: 24px 0 6px; }
+.ex-end h2:not(:first-child) { margin-top: 40px; }
+.ex-end .small { margin-top: 32px; }
+@media (max-width: 640px) {
+  .ex-guide { grid-template-columns: 1fr; gap: 20px; }
+  .ex-guide img { width: 150px; }
+  .ex-table th, .ex-table td { padding: 12px 10px; }
+  .ex-wrap { padding: 48px 20px; }
+}
