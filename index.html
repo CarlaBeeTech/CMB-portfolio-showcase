@@ -938,6 +938,42 @@ document.querySelectorAll('.guide-dialog').forEach(function (d) {
   d.addEventListener('close', function () { d.querySelectorAll('video').forEach(function (v) { v.pause(); }); });
 });
 </script>
+<script>
+// Counts clicks per product, so I can see which topics people like. No names, cookies or personal details.
+(function () {
+  var special = {
+    '9B66oH0p5fub2gMgIn4Rq03': ['kit', 'The Resume Makeover Kit'],
+    'bJebJ12xdgyf8Fa8bR4Rq0c': ['bundle-2', 'Pick any 2 guides'],
+    '28EeVd3Bhgyf6x2cs74Rq05': ['bundle-3', 'Pick any 3 guides'],
+    '6oU9AT2xd3Lt6x2fEj4Rq02': ['review', 'Resume Review & Update']
+  };
+  function count(action, item) {
+    try { if (item && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: action + '-' + item[0], title: item[1], event: true }); } catch (e) {}
+  }
+  function fromDialog(d) {
+    var h = d && d.querySelector('h2, h3');
+    return d ? [d.id.replace(/^d-/, ''), h ? h.textContent.trim() : d.id] : null;
+  }
+  function itemFor(el) {
+    var d = el.closest('.guide-dialog'); if (d) return fromDialog(d);
+    var t = el.closest('[data-tile]'); if (t) return fromDialog(document.getElementById(t.dataset.tile));
+    if (el.closest('#breaking-into-it')) return fromDialog(document.getElementById('d-it'));
+    if (el.closest('#kit')) return special['9B66oH0p5fub2gMgIn4Rq03'];
+    return null;
+  }
+  document.addEventListener('click', function (e) {
+    var buy = e.target.closest('a[href*="buy.stripe.com"]');
+    if (buy) { count('buy', special[buy.href.split('/').pop()] || itemFor(buy)); return; }
+    var o = e.target.closest('[data-open]');
+    if (o) { count('look', fromDialog(document.getElementById(o.dataset.open))); return; }
+    var t = e.target.closest('[data-tile]');
+    if (t && !e.target.closest('a')) count('look', itemFor(t));
+  });
+  document.querySelectorAll('video').forEach(function (v) {
+    v.addEventListener('play', function () { count('watch', itemFor(v)); }, { once: true });
+  });
+})();
+</script>
 <script data-goatcounter="https://carlabee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
