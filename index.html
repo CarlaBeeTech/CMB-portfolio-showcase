@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -71,10 +71,12 @@
     </div>
 
     <div id="kit" class="card featured" style="margin-top: 32px">
-      <div class="cover" aria-hidden="true">
-        <div class="t">The Resume Makeover Kit<span>.</span></div>
-        <div class="b">16 careers · Carla Bee</div>
-      </div>
+      <figure id="watch" class="kit-video">
+        <video controls playsinline preload="metadata" width="720" height="1280" poster="images/resume-makeover-kit-video-poster.jpg?v=2" aria-label="Carla Bee shows what's inside The Resume Makeover Kit (1 minute, with captions)">
+          <source src="files/resume-makeover-kit-video.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>See what's inside in about a minute</strong><br>Presented by my AI avatar.</figcaption>
+      </figure>
       <div class="info">
         <p class="small"><strong style="color: var(--honey-text)">Digital download · PDF</strong></p>
         <h3>The Resume Makeover Kit</h3>
@@ -92,21 +94,6 @@
           <a class="btn btn-dark" href="https://buy.stripe.com/9B66oH0p5fub2gMgIn4Rq03">Buy now</a>
         </div>
         <p class="small" style="margin-top: 16px">Instant download after checkout. Secure payment by Stripe. <a href="refund-policy.html">Refund policy</a></p>
-      </div>
-    </div>
-
-    <div id="watch" class="card kit-video">
-      <video controls playsinline preload="metadata" poster="images/resume-makeover-kit-video-poster.jpg">
-        <source src="files/resume-makeover-kit-video.mp4" type="video/mp4">
-      </video>
-      <div class="info">
-        <p class="eyebrow">Watch first</p>
-        <h3>See what's inside the kit in about a minute</h3>
-        <p class="lead" style="margin: 16px 0 24px">Your resume may be speaking your old job's language. Here's how the kit helps you change that.</p>
-        <div class="btn-row">
-          <a class="btn btn-honey" href="https://buy.stripe.com/9B66oH0p5fub2gMgIn4Rq03">Get the kit · $19</a>
-        </div>
-        <p class="small" style="margin-top: 16px">Presented by my AI avatar.</p>
       </div>
     </div>
 

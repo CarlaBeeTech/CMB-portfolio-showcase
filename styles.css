@@ -122,10 +122,10 @@ a:hover { color: var(--honey-text); }
 .bundles .bundle { border: 2px solid var(--honey); }
 .bundle .badge { align-self: flex-start; }
 
-.kit-video { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; margin-top: 24px; scroll-margin-top: 24px; }
-.kit-video video { flex: 0 1 260px; width: 100%; max-width: 260px; aspect-ratio: 9 / 16; border-radius: 16px; background: var(--ink); }
-.kit-video .info { flex: 1 1 380px; min-width: 0; }
-.kit-video h3 { font-size: 30px; }
+.kit-video { flex: 0 1 300px; margin: 0; scroll-margin-top: 24px; }
+.kit-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; background: var(--ink); }
+.kit-video figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; text-align: center; color: var(--muted); }
+.kit-video strong { color: var(--ink); }
 .btn-outline { color: var(--ink); border: 1px solid var(--ink); }
 .link-btn { align-self: flex-start; background: none; border: 0; padding: 8px 0; min-height: 44px; font: inherit; font-size: 16px; font-weight: 600; color: var(--honey-text); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .link-btn:hover { color: var(--ink); }
@@ -231,7 +231,7 @@ textarea { resize: vertical; line-height: 1.5; }
   .guide-dialog img { flex-basis: auto; width: 130px; }
   .guide-video { flex-direction: column-reverse; align-items: stretch; gap: 12px; }
   .guide-video video { flex-basis: auto; width: 100%; max-width: 240px; margin: 0 auto; }
-  .kit-video video { flex-basis: 100%; margin: 0 auto; }
+  .kit-video { max-width: 300px; margin: 0 auto; }
   .card { padding: 24px; }
   .section { padding: 64px 0; }
   .hero { padding: 64px 0 80px; }
