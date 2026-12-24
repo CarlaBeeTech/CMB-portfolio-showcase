@@ -136,12 +136,15 @@ button.alt{background:none;border:1px solid var(--line)}
     else if(e.target.closest('.again')){reset();document.getElementById('sample').scrollIntoView();d.querySelector('.go').focus({preventScroll:true})}
   });
 })();
+// Counts intro video plays and signups for the Store page. No names, emails or answers are sent.
+function tally(a){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:a+'-early-access',title:'AI Reel Studio early access',event:true})}catch(e){}}
+document.querySelector('video.av').addEventListener('play',function(){tally('watch')},{once:true});
 document.getElementById('early').addEventListener('submit',async function(e){
   e.preventDefault();var f=e.target,b=f.querySelector('button'),m=document.getElementById('msg');
   b.disabled=true;m.textContent='Sending…';
   var data=new FormData(f),picks=data.getAll('wants_to_make');if(picks.length)data.set('wants_to_make',picks.join('; '));
   try{var r=await fetch(f.action,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;
-    f.reset();m.textContent="You're on the list. I'll email you when there's news.";
+    tally('join');f.reset();m.textContent="You're on the list. I'll email you when there's news.";
   }catch(x){m.innerHTML='That didn\'t go through. Please try again, or email <a href="mailto:info@carlabee.com">info@carlabee.com</a>.';}
   b.disabled=false;
 });
