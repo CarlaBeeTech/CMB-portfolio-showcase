@@ -283,3 +283,18 @@ textarea { resize: vertical; line-height: 1.5; }
   .ex-table th, .ex-table td { padding: 12px 10px; }
   .ex-wrap { padding: 48px 20px; }
 }
+
+/* Designs and printables */
+.designs { background: #fff; border-top: 1px solid var(--line); }
+.design-grid { margin-top: 40px; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
+.design img { width: 100%; height: auto; border-radius: 10px; margin-bottom: 6px; }
+.designs.alt { background: var(--paper); }
+.designs, #shop, #free, #review, #about { scroll-margin-top: 12px; }
+.cats { background: var(--honey); }
+.cats .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; padding-top: 28px; padding-bottom: 28px; }
+.cats a { background: #fff; border-radius: 12px; padding: 20px; text-decoration: none; display: block; }
+.cats a:hover { box-shadow: 0 6px 20px rgba(26, 26, 26, .18); }
+.cats strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 20px; margin-bottom: 4px; }
+.cats span { font-size: 15px; color: var(--muted); line-height: 1.45; display: block; }
+.design-pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.guide-dialog .design-pics img { width: 100%; }
