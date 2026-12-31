@@ -291,7 +291,7 @@ textarea { resize: vertical; line-height: 1.5; }
 .designs.alt { background: var(--paper); }
 .designs, #interviews, #shop, #free, #review, #about { scroll-margin-top: 12px; }
 .cats { background: var(--honey); }
-.cats .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px; padding-top: 28px; padding-bottom: 28px; }
+.cats .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; padding-top: 28px; padding-bottom: 28px; }
 .cats a { background: #fff; border-radius: 12px; padding: 20px; text-decoration: none; display: block; }
 .cats a:hover { box-shadow: 0 6px 20px rgba(26, 26, 26, .18); }
 .cats strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 20px; margin-bottom: 4px; }

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,6 +35,7 @@
       <a href="#shop">Career</a>
       <a href="#interviews">Interviews</a>
       <a href="#designs">Printables</a>
+      <a href="#business">Side Business</a>
       <a href="#games">Game Night</a>
       <a href="#free">Free</a>
       <a href="#review">Resume Review</a>
@@ -67,6 +68,7 @@
     <a href="#shop"><strong>Career and resumes</strong><span>Resume makeovers for 19 careers and getting into IT</span></a>
     <a href="#interviews"><strong>Interviews and LinkedIn</strong><span>What to say, and how to be found</span></a>
     <a href="#designs"><strong>Printables and checklists</strong><span>Black history activities for kids and call checklists</span></a>
+    <a href="#business"><strong>Side business</strong><span>How to become a Missouri notary and find clients</span></a>
     <a href="#games"><strong>Game Night</strong><span>Trivia for grown-ups and family reunion games</span></a>
     <a href="#free"><strong>Free downloads</strong><span>A Social Security call organizer and 15 resume words to swap</span></a>
   </div>
@@ -368,7 +370,26 @@
   </div>
 </section>
 
-<section id="games" class="section designs alt">
+<section id="business" class="section designs alt">
+  <div class="wrap">
+    <p class="eyebrow">Side business</p>
+    <h2>Turn a skill into income</h2>
+    <p class="lead" style="margin-top: 12px">Plain-English guides with pages you can print and use.</p>
+    <div class="grid-3 design-grid">
+      <div class="product tile design" data-tile="d-notary">
+        <img src="images/design-notary-1.jpg" alt="Preview of Missouri Notary Starter Guide" width="900" height="900" loading="lazy">
+        <span class="tag">For new notaries</span>
+        <h3>Missouri Notary Starter Guide</h3>
+        <p class="hook">From “How do I start?” to your first paid signing.</p>
+        <p>The steps, the rules and the business side, all in order and in plain English.</p>
+        <button type="button" class="link-btn" data-open="d-notary" aria-haspopup="dialog">See what's inside<span class="sr-only">: Missouri Notary Starter Guide</span></button>
+        <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-dark btn-sm" href="https://buy.stripe.com/7sY7sLfjZchZ08EgIn4Rq0x" aria-label="Buy Missouri Notary Starter Guide, $7.99">Buy now</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="games" class="section designs ">
   <div class="wrap">
     <p class="eyebrow">Game Night</p>
     <h2>Games for the grown-ups, and everyone else</h2>
@@ -570,6 +591,24 @@
   <div class="design-pics"><img src="images/design-linkedin-2.jpg" alt="" width="600" height="600" loading="lazy"><img src="images/design-linkedin-3.jpg" alt="" width="600" height="600" loading="lazy"><img src="images/design-linkedin-4.jpg" alt="" width="600" height="600" loading="lazy"></div>
   <div class="buy"><span class="price-sm">$9.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/7sY8wP3Bheq71cIdwb4Rq0u">Buy now</a></div>
   <p class="small">PDF, 11 pages. Not affiliated with or endorsed by LinkedIn. No guide can guarantee a job. Instant download; nothing is mailed. <a href="refund-policy.html">Refund policy</a></p>
+</dialog>
+
+<dialog id="d-notary" class="guide-dialog" aria-labelledby="t-notary">
+  <button type="button" class="close" data-close aria-label="Close">×</button>
+  <div class="top">
+    <img src="images/design-notary-1.jpg" alt="" width="900" height="900" loading="lazy">
+    <div>
+      <h3 id="t-notary">Missouri Notary Starter Guide</h3>
+      <p class="hook">From “How do I start?” to your first paid signing.</p>
+      <p class="who">For anyone in Missouri who wants to become a notary, or who has a commission and wants to get clients. From Carla Bee, a Missouri notary.</p>
+      <h4>What you get</h4>
+      <ul><li>Six steps to your commission, with a cost list and deadline tracker</li><li>An eight-step checklist for every notarization, and what to say when the answer is no</li><li>Travel fee and loan signing math</li><li>A 30-day plan to find clients, with an email you can copy</li><li>Fee sheet, appointment sheet and a 10-question practice quiz</li></ul>
+    </div>
+  </div>
+  <h4>A closer look</h4>
+  <div class="design-pics"><img src="images/design-notary-2.jpg" alt="" width="600" height="600" loading="lazy"><img src="images/design-notary-3.jpg" alt="" width="600" height="600" loading="lazy"><img src="images/design-notary-4.jpg" alt="" width="600" height="600" loading="lazy"></div>
+  <div class="buy"><span class="price-sm">$7.99</span><a class="btn btn-honey btn-sm" href="https://buy.stripe.com/7sY7sLfjZchZ08EgIn4Rq0x">Buy now</a></div>
+  <p class="small">PDF, 16 pages, letter size. General education, not legal advice. Not affiliated with the Missouri Secretary of State, whose handbook and forms are at sos.mo.gov/notary. Instant download; nothing is mailed. <a href="refund-policy.html">Refund policy</a></p>
 </dialog>
 
 <dialog id="d-trivia" class="guide-dialog" aria-labelledby="t-trivia">
